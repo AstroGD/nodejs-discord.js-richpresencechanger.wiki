@@ -18,3 +18,25 @@ Scrolle nach unten und klicke auf `Enable Rich Presence`
 
 ![Enable Rich Presence](https://imgur.com/q00JtPM.png)
 
+Lade hier nun deine Bilder hoch, die später in deinem Spiel angezeigt werden können
+
+![upload assets](https://imgur.com/rggKAFC.png)
+
+### WICHTIG!
+
+- Bilder mit dem Typ "small" werden nur als kleines Rundes Bild angezeigt, Bilder des Typs "large" nur als quadratische Hauptbilder.
+- Die Mindestauflösung pro Bild beträgt 512x512 Pixel
+- Merke dir den Namen, den du für das Bild eingegeben hast. Dieser sollte am Besten aus Kleinbuchstaben und Unterstrichen bestehen. Den Namen benötigst du dann
+[hier](http://example.org)
+
+Clicke nun auf `Save Changes` - Tada. Die Apllikation ist fertig und bereit, eingesetzt zu werden
+
+
+### ZUSATZ: Benutzung von Rich Presence mit mehreren Accounts
+
+Solltest du deine Applikation mit mehreren Discord Accounts benutzen wollen, musst du sie erst freischalten. Der Account mit dem du dich bei der Erstellung angemeldet hast, ist schon gewhitelisted.
+
+Um einen Account zu Whitelisten, gib seinen Benutzernamen und Discriminator ein (Beispiel#1234)
+Du kannst bis zu 50 Benutzer whitelisten.
+
+![Whitelist](https://imgur.com/Fedi0Kb.png)
