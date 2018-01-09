@@ -32,6 +32,9 @@ Lade hier nun deine Bilder hoch, die sp√§ter in deinem Spiel angezeigt werden k√
 Clicke nun auf `Save Changes` - Tada. Die Apllikation ist fertig und bereit, eingesetzt zu werden
 
 
+***
+
+
 ### ZUSATZ: Benutzung von Rich Presence mit mehreren Accounts
 
 Solltest du deine Applikation mit mehreren Discord Accounts benutzen wollen, musst du sie erst freischalten. Der Account mit dem du dich bei der Erstellung angemeldet hast, ist schon gewhitelisted.
