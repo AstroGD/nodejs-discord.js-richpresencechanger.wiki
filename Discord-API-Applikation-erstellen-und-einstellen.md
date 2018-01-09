@@ -1,1 +1,1 @@
-# Discord API-Applikation erstellen und einstellen
+# Discord API-Applikation
