@@ -22,7 +22,7 @@ Schritt 7: Öffne settings.json
  - Speichere die Datei und schließe sie
  - Wenn du magst, dass sich der Timer beim Ändern deines states resettet, ändere `resettimerwhenstatechanges` zu `true`
 
-Keine Ahnung was bei ClientID reinmuss? - klicke [hier](http://example.org)
+Keine Ahnung was bei ClientID reinmuss? - klicke [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Discord-API-Applikation-erstellen-und-einstellen)
 
 Schritt 8: Bearbeite presence.json
 
