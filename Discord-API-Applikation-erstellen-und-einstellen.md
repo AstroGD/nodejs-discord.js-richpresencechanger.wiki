@@ -27,7 +27,7 @@ Lade hier nun deine Bilder hoch, die später in deinem Spiel angezeigt werden k�
 - Bilder mit dem Typ "small" werden nur als kleines Rundes Bild angezeigt, Bilder des Typs "large" nur als quadratische Hauptbilder.
 - Die Mindestauflösung pro Bild beträgt 512x512 Pixel
 - Merke dir den Namen, den du für das Bild eingegeben hast. Dieser sollte am Besten aus Kleinbuchstaben und Unterstrichen bestehen. Den Namen benötigst du dann
-[hier](http://example.org)
+[hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Status-%C3%A4ndern)
 
 Clicke nun auf `Save Changes` - Tada. Die Applikation ist fertig und bereit, eingesetzt zu werden
 
