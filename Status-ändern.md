@@ -31,4 +31,4 @@ Keine Ahnung, was largeImageKey, smallImageKey oder Applikation ist? - Klicke [h
 ***
 
 
-Speicherst du nun die Datei, ist dein Status fertig. Wie du ihn aufrufst erfährst du [hier](http://example.org)
+Speicherst du nun die Datei, ist dein Status fertig. Wie du ihn aufrufst erfährst du [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Befehls%C3%BCbersicht)
