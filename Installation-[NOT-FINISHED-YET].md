@@ -16,4 +16,15 @@ Schritt 5: Starte deine Kommandozeile und navigiere zum heruntergeladenen Code (
 
 Schritt 6: Gib ein `npm install` und drücke enter
 
-Schritt 7: 
+Schritt 7: Öffne settings.json
+ - Gib deinen Startstatus bei initialstate ein
+ - Gib deine ClientID ein
+ - Speichere die Datei und schließe sie
+
+Keine Ahnung was bei ClientID reinmuss? - klicke [hier](http://example.org)
+
+Schritt 8: Bearbeite presence.json
+
+Mehr Infos dazu [hier](http://example.org)
+
+Schritt 9: 
