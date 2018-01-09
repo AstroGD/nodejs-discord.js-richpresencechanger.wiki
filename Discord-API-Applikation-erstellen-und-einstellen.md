@@ -29,7 +29,7 @@ Lade hier nun deine Bilder hoch, die später in deinem Spiel angezeigt werden k�
 - Merke dir den Namen, den du für das Bild eingegeben hast. Dieser sollte am Besten aus Kleinbuchstaben und Unterstrichen bestehen. Den Namen benötigst du dann
 [hier](http://example.org)
 
-Clicke nun auf `Save Changes` - Tada. Die Apllikation ist fertig und bereit, eingesetzt zu werden
+Clicke nun auf `Save Changes` - Tada. Die Applikation ist fertig und bereit, eingesetzt zu werden
 
 
 ***
