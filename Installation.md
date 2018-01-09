@@ -27,4 +27,10 @@ Schritt 8: Bearbeite presence.json
 
 Mehr Infos dazu [hier](http://example.org)
 
-Schritt 9: 
+Schritt 9: Bearbeite `Start Rich Presence.bat`
+ - Gib anstatt `C:\PATH\TO\PROJECTFOLDER\app.js` den Pfad zur app.js Datei an
+ - Speichere die Datei
+
+Schritt 10: Kopiere `Start Rich Presence.bat` an einen Ort wo du magst und doppelklicke darauf
+
+Schritt 11: Das Programm startet. Viel Spaß ^^
