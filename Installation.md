@@ -26,7 +26,7 @@ Keine Ahnung was bei ClientID reinmuss? - klicke [hier](https://github.com/Astro
 
 Schritt 8: Bearbeite presence.json
 
-Mehr Infos dazu [hier](http://example.org)
+Mehr Infos dazu [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Status-%C3%A4ndern)
 
 Schritt 9: Bearbeite `Start Rich Presence.bat`
  - Gib anstatt `C:\PATH\TO\PROJECTFOLDER\app.js` den Pfad zur app.js Datei an
