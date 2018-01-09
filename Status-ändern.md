@@ -25,7 +25,7 @@ Dies ist ein Beispielstatus. "on" ist hierbei der Befehlsname, den du nacher in 
 
 ![Overview](https://imgur.com/P72uj3J.png)
 
-Keine Ahnung, was largeImageKey, smallImageKey oder Applikation ist? - Klicke [hier](http://example.org)
+Keine Ahnung, was largeImageKey, smallImageKey oder Applikation ist? - Klicke [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Discord-API-Applikation-erstellen-und-einstellen)
 
 
 ***
