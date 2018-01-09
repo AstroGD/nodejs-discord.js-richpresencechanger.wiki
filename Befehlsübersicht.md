@@ -2,7 +2,7 @@
 
 ![Command Prompt](https://imgur.com/TZ4W33Q.png)
 
-Hier siehst du das laufende Programm. Gib einfach den Namen deines Status ein und drücke Enter, um dein Spiel zu ändern. Wie du einen Status erstellst, erfährst du [hier](http://example.org)
+Hier siehst du das laufende Programm. Gib einfach den Namen deines Status ein und drücke Enter, um dein Spiel zu ändern. Wie du einen Status erstellst, erfährst du [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Status-%C3%A4ndern)
 
 Alternativ gibt es folgende Befehle:
 
