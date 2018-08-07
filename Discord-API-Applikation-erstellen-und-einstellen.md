@@ -8,7 +8,7 @@ Erstelle eine Applikation
 
 Gib einen Namen ein (Dieser Name wird später wie im Bild markiert angezeigt) und clicke dann auf `Create App!`
 
-![Applicationname](https://imgur.com/aW1j1Bm.png)
+![Applicationname](https://imgur.com/ePGBo1e.png)
 
 Ganz oben steht nun die Client ID - Gib diese bei `clientid` in `settings.json` ein
 
