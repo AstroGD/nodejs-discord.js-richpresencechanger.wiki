@@ -1,8 +1,8 @@
 # Installation des Programms
 
-Schritt 1: Lade NodeJS herunter. Dieses Programm wurde mit Version 8.9.4 getestet (Stand: 09.01.2018)
+Schritt 1: Lade NodeJS herunter. Dieses Programm wurde mit Version 10.8.0 getestet (Stand: 07.08.2018)
 
-[Herunterladen](https://nodejs.org/download/release/v8.9.4/)
+[Herunterladen](https://nodejs.org/download/release/v10.8.0/)
 
 Schritt 2: Lade Git herunter. Dieses Programm wurde mit Version 2.15.1 getestet (Stand: 09.01.2018)
 
