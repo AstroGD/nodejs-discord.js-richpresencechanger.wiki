@@ -17,11 +17,11 @@ Um den Status zu ändern, musst du erstmal welche erstellen. - Das zeige ich dir
 
 Dies ist ein Beispielstatus. "on" ist hierbei der Befehlsname, den du nacher in der Commandozeile eingibst.
 
-"details" ist der Text, der im Bild unten als "Abwesend :(" angezeigt wird
-Bei "largeImageKey" gibst du den Namen des Bildes in deine Applikation ein, welches du groß anzeigen möchtest. (Im Bild das Rechteckige Bild)
-Bei "smallImageKey" gibst du den Namen des Bildes in deine Applikation ein, welches du groß anzeigen möchtest. (Im Bild das kleine runde Bild neben dem Rechteckigen)
-"largeImageText" ist der Text, der erscheint, wenn du über das große Bild mit dem Mauszeiger fährst
-"smallImageText" ist der Text, der erscheint, wenn du über das kleine Bild mit dem Mauszeiger fährst
+- "details" ist der Text, der im Bild unten als "Abwesend :(" angezeigt wird
+- Bei "largeImageKey" gibst du den Namen des Bildes in deine Applikation ein, welches du groß anzeigen möchtest. (Im Bild das Rechteckige Bild)
+- Bei "smallImageKey" gibst du den Namen des Bildes in deine Applikation ein, welches du groß anzeigen möchtest. (Im Bild das kleine runde Bild neben dem Rechteckigen)
+- "largeImageText" ist der Text, der erscheint, wenn du über das große Bild mit dem Mauszeiger fährst
+- "smallImageText" ist der Text, der erscheint, wenn du über das kleine Bild mit dem Mauszeiger fährst
 
 ![Overview](https://imgur.com/7qSLiJ1.png)
 
