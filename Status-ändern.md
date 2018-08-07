@@ -18,12 +18,12 @@ Um den Status zu ändern, musst du erstmal welche erstellen. - Das zeige ich dir
 Dies ist ein Beispielstatus. "on" ist hierbei der Befehlsname, den du nacher in der Commandozeile eingibst.
 
 "details" ist der Text, der im Bild unten als "Abwesend :(" angezeigt wird
-"largeImageKey" ist der Name eines Bildes des Typs "large" in deiner Applikation (Im Bild mein graues Profilbild)
-"smallImageKey" ist der Name eines Bildes des Typ "small" in deiner Applikation (Im Bild das kleine runde Bild neben meinem grauen Profilbild)
+Bei "largeImageKey" gibst du den Namen des Bildes in deine Applikation ein, welches du groß anzeigen möchtest. (Im Bild das Rechteckige Bild)
+Bei "smallImageKey" gibst du den Namen des Bildes in deine Applikation ein, welches du groß anzeigen möchtest. (Im Bild das kleine runde Bild neben dem Rechteckigen)
 "largeImageText" ist der Text, der erscheint, wenn du über das große Bild mit dem Mauszeiger fährst
 "smallImageText" ist der Text, der erscheint, wenn du über das kleine Bild mit dem Mauszeiger fährst
 
-![Overview](https://imgur.com/P72uj3J.png)
+![Overview](https://imgur.com/7qSLiJ1.png)
 
 Keine Ahnung, was largeImageKey, smallImageKey oder Applikation ist? - Klicke [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Discord-API-Applikation-erstellen-und-einstellen)
 
