@@ -1,6 +1,6 @@
 # Alle verfügbaren Befehle
 
-![Command Prompt](https://imgur.com/TZ4W33Q.png)
+![Command Prompt](https://imgur.com/r8sh7WQ.png)
 
 Hier siehst du das laufende Programm. Gib einfach den Namen deines Status ein und drücke Enter, um dein Spiel zu ändern. Wie du einen Status erstellst, erfährst du [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Status-%C3%A4ndern)
 
@@ -10,7 +10,7 @@ Alternativ gibt es folgende Befehle:
 
 Um den im Bild markierten Text zu ändern, gib setstate <Text> ein und drücke Enter. `setstate Test` Ändert den Text zu `Test`
 
-![Setstate](https://imgur.com/yt9M7Zz.png)
+![Setstate](https://imgur.com/HFpqvu5.png)
 
 ## exit
 
