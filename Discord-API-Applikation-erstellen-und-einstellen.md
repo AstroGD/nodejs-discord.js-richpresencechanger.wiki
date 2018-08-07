@@ -4,7 +4,7 @@ Gehe auf diese Seite: [Discord API](https://discordapp.com/developers/applicatio
 
 Erstelle eine Applikation
 
-![Create Application](https://imgur.com/FDkbGjL.png)
+![Create Application](https://imgur.com/8y9OTRN.png)
 
 Gib einen Namen ein (Dieser Name wird später wie im Bild markiert angezeigt) und clicke dann auf `Create App!`
 
@@ -12,24 +12,23 @@ Gib einen Namen ein (Dieser Name wird später wie im Bild markiert angezeigt) un
 
 Ganz oben steht nun die Client ID - Gib diese bei `clientid` in `settings.json` ein
 
-![ClientID](https://imgur.com/M9Hv4TI.png)
+![ClientID](https://imgur.com/bnYhzkL.png)
 
-Scrolle nach unten und klicke auf `Enable Rich Presence`
+Klicke nun im Menü auf "Rich Presence" und dann auf Art Assets
 
-![Enable Rich Presence](https://imgur.com/q00JtPM.png)
+![Go to Rich Presence](https://imgur.com/lkSJz5d.png)
 
 Lade hier nun deine Bilder hoch, die später in deinem Spiel angezeigt werden können
 
-![upload assets](https://imgur.com/rggKAFC.png)
+![upload assets](https://imgur.com/HUZqUER.png)
 
 ### WICHTIG!
 
-- Bilder mit dem Typ "small" werden nur als kleines Rundes Bild angezeigt, Bilder des Typs "large" nur als quadratische Hauptbilder.
 - Die Mindestauflösung pro Bild beträgt 512x512 Pixel
 - Merke dir den Namen, den du für das Bild eingegeben hast. Dieser sollte am Besten aus Kleinbuchstaben und Unterstrichen bestehen. Den Namen benötigst du dann
 [hier](https://github.com/AstroGD/nodejs-discord.js-richpresencechanger/wiki/Status-%C3%A4ndern)
 
-Clicke nun auf `Save Changes` - Tada. Die Applikation ist fertig und bereit, eingesetzt zu werden
+Clicke nun auf `Upload Assets` - Tada. Die Applikation ist fertig und bereit, eingesetzt zu werden
 
 
 ***
@@ -39,7 +38,7 @@ Clicke nun auf `Save Changes` - Tada. Die Applikation ist fertig und bereit, ein
 
 Solltest du deine Applikation mit mehreren Discord Accounts benutzen wollen, musst du sie erst freischalten. Der Account mit dem du dich bei der Erstellung angemeldet hast, ist schon gewhitelisted.
 
-Um einen Account zu Whitelisten, gib seinen Benutzernamen und Discriminator ein (Beispiel#1234)
+Um einen Account zu Whitelisten, gib seinen Benutzernamen und Discriminator unter App Whitelist im Menü ein (Beispiel#1234)
 Du kannst bis zu 50 Benutzer whitelisten.
 
-![Whitelist](https://imgur.com/Fedi0Kb.png)
+![Whitelist](https://imgur.com/VxhYIsR.png)
