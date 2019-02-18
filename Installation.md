@@ -4,7 +4,7 @@ Schritt 1: Lade NodeJS herunter. Dieses Programm wurde mit Version 10.13.0 getes
 
 [Herunterladen](https://nodejs.org/download/release/v10.13.0/)
 
-Schritt 2: Installiere beides und starte den Rechner neu
+Schritt 2: Installiere dieses und starte den Rechner neu
 
 Schritt 3: Lade meinen Code herunter.
 
